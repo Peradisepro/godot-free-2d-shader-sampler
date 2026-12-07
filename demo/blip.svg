@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- "Blip", an original demo character. Padding on every side leaves room for outline and glow effects. -->
+  <g transform="translate(5,14) scale(0.92)">
+    <!-- antenna -->
+    <path d="M64 24 Q58 12 66 6" stroke="#10233f" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="67" cy="6" r="5" fill="#ffd166" stroke="#10233f" stroke-width="3"/>
+    <!-- body -->
+    <path d="M64 22 C92 22 104 50 104 78 C104 100 88 108 64 108 C40 108 24 100 24 78 C24 50 36 22 64 22 Z" fill="#2ec4b6" stroke="#10233f" stroke-width="5"/>
+    <!-- belly shading -->
+    <path d="M30 86 C36 100 48 104 64 104 C80 104 92 100 98 86 C90 96 78 99 64 99 C50 99 38 96 30 86 Z" fill="#1a8c82"/>
+    <!-- highlight -->
+    <ellipse cx="46" cy="44" rx="10" ry="6" fill="#cbf3f0" transform="rotate(-35 46 44)"/>
+    <!-- eyes -->
+    <ellipse cx="51" cy="66" rx="8" ry="10" fill="#ffffff"/>
+    <ellipse cx="77" cy="66" rx="8" ry="10" fill="#ffffff"/>
+    <circle cx="53" cy="68" r="4.5" fill="#10233f"/>
+    <circle cx="79" cy="68" r="4.5" fill="#10233f"/>
+    <circle cx="55" cy="66" r="1.5" fill="#ffffff"/>
+    <circle cx="81" cy="66" r="1.5" fill="#ffffff"/>
+    <!-- cheeks -->
+    <ellipse cx="40" cy="81" rx="6" ry="3.5" fill="#ff8fab" opacity="0.85"/>
+    <ellipse cx="88" cy="81" rx="6" ry="3.5" fill="#ff8fab" opacity="0.85"/>
+    <!-- mouth -->
+    <path d="M59 83 Q64 89 69 83" stroke="#10233f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
