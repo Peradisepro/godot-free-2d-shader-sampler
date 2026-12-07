@@ -1,0 +1,4 @@
+# Only the addon folder is included in Asset Library downloads.
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore
